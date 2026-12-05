@@ -147,19 +147,4 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
-
-  const contactForm = document.querySelector('.contact-form');
-  const contactThanks = document.querySelector('.contact-thanks');
-
-  if (contactForm) {
-    contactForm.addEventListener('submit', (event) => {
-      event.preventDefault();
-      // Demo only: no real submission endpoint wired up.
-      contactForm.hidden = true;
-
-      if (contactThanks) {
-        contactThanks.hidden = false;
-      }
-    });
-  }
 });
